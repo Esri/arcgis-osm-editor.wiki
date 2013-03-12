@@ -20,7 +20,7 @@
 === Customization for the Feature Service ===
 * [[Create a custom template mxd]]
 * [[Change synchronization intervals in Create Feature Service interface]]
-===More Details about the Tools===
+==More Details about the Tools==
 * [[Tools]]
-===How to Contribute===
+==How to Contribute==
 * [[Contribute]]
