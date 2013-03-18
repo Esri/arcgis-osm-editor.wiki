@@ -20,4 +20,4 @@ Through the [http://www.esri.com/arcgis-for-home/index.html ArcGIS for Home Use 
 We welcome found issues, defects, enhancement ideas, or your user stories. See the "[[Contribute]]" topic for reporting them to us.
 
 ----
-Next to: [[documentation]]
+Next to: [[Documentation]]
