@@ -17,7 +17,7 @@ The ArcGIS Editor for OpenStreetMap allows you to use ArcGIS tools for working w
 Through the [http://www.esri.com/arcgis-for-home/index.html ArcGIS for Home Use Program] you can get ArcGIS Desktop, install the ArcGIS Editor for OpenStreetMap extension (free), and then use the powerful ArcGIS editing environment to download and use OSM data, and contribute data back to OSM. 
 
 == Contributing Feedback ==
-We welcome found issues, defects, enhancement ideas, or your user stories. See [How to Contribute|Contribute] for reporting them to us.
+We welcome found issues, defects, enhancement ideas, or your user stories. See the "[[Contribute]]" topic for reporting them to us.
 
 ----
 Next to: [[documentation]]
