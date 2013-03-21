@@ -162,7 +162,7 @@ To compile for ArcGIS 10.0 environments, you will need to enter in specific inpu
 [[image:10_project_compile.png]]
 
 * ''Compiling from the Command Line (ArcGIS 10.0 environments)''
-When running MSBuild.exe to compile the solution, add the following parameter to the command line.
+When running MSBuild.exe to compile the solution, add the following parameter to the command line: 
 <nowiki>/p:DefineConstants="ARCGIS_10_0"</nowiki>
 
 ----
