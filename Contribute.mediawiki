@@ -10,5 +10,5 @@ Yes, contribute to the project! Fork the code, make a good change, and then subm
 If you notice problems with the wiki or have documentation to add then let us know!
 
 ----
-Previous topic: [Documentation]
-Next topic: [What's Next]
+Previous topic: [[Documentation]]
+Next topic: [[What's Next]]
