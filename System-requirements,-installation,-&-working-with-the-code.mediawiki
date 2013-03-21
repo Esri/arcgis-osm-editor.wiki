@@ -160,7 +160,7 @@ To compile for ArcGIS 10.1 environments, you can just run the compiler without a
 To compile for ArcGIS 10.0 environments, you will need to enter in specific inputs. Below, we describe compiling through the Visual Studio UI, and compiling from a command line
 * ''Compiling from the Visual Studio UI (ArcGIS 10.0 environments)'' - Enter “ARCGIS_10_0” in the Conditional compilation symbols text box in the Build window for the GeoProcessing project properties, as shown below. '''Important''': Do not check the project file into source control with this symbol set.
 
-[file:https://raw.github.com/wiki/Esri/arcgis-osm-editor/images/10_project_compile.png?login=eggwhites&token=bf416f3b8628115f9282e6a18fd7a1b4]
+[[images/10_project_compile.png]]
 
 * ''Compiling from the Command Line (ArcGIS 10.0 environments)''
 When running MSBuild.exe to compile the solution, add the following parameter to the command line: 
