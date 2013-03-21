@@ -100,23 +100,23 @@ The installation instructions and installed components of the ArcGIS Editor for 
 To install the ArcGIS Editor for OSM Server component on ArcGIS 10.1, you will need to work through the screens the installer presents carefully. The installer has many automatic checks for connections to ensure that the information you provide is adequate for installing the server component.  You may notice a delay after inputting information in the wizard screen – this occurs because the installer is doing those checks.  Follow the steps below.
 * Launch the installer by double-clicking the setup.exe.  Begin the installation, accepting the license presented.
 * Upon accepting the license, you will be notified that in addition to installing the ArcGIS Editor for OSM Server component, the installation will also install three other components – Microsoft SQL Server Compact 4.0, Microsoft ASP.Net MVC3, and Microsoft Entity Framework  – if not already present. These components have a different license than the license for the ArcGIS Editor for OSM, and so you will be prompted to accept the licenses for those components later in the installation process. Click “Yes” to acknowledge this and proceed to the next screen.
-[[image:additional''components.png]]
+[[images/additional_components.png]]
 *On the next screen, you will enter information that connects the ArcGIS Editor for OSM with your ArcGIS Server instance, as shown and described below:
-[[image:server''installer1.png]] 
+[[images/server_installer1.png]] 
 * Parameters:
 ** ''Server Name'': Name of the server hosting ArcGIS Server.
 ** ''Instance URL'': The URL to your ArcGIS Server instance.
 ** ''ArcGIS Server Primary Site Administrator Account'': This is the username and password of the ArcGIS Server user who can access the ArcGIS Server site where your services will be created and maintained.
 ** ''Publishing User'': The username and password of an ArcGIS Server user who can publish services. If this user should be the same as the ArcGIS Server Primary Site Administrator Account, check the box that indicates this.
 * Click Next. The next screen shows more parameters for creating your feature service. Fill out the fields as shown and described below:
-[[image:server''installer2.png]] 
+[[images/server_installer2.png]] 
 * Fill out:
 ** ''OSM Application Admin User'': username and password to a user who has access to the inetpub directory for IIS, and the local folder structure for creating/storing the generated mxd files. If this user should be the same as the ArcGIS Server Primary Site Administrator Account, check the box that indicates this.
 ** ''Directories - Working Folder'': where the template MXDs and ArcSDE geodatabase information is stored. Default is C:\Data\OSM.
 **  ''Directories - Output Folder'': where the output MXD ArcGIS Server uses for the feature service is stored. Default is C:\arcgisserver\directories\arcgisoutput.
 ** ''SDE Platform'': Indicate which of the three supported database platforms you are using for SDE.
 * Click Next.  Now you will be presented with fields to further describe the SDE connection. Fill these out as shown and described below:
-[[image:server''installer3.png]] 
+[[images/server_installer3.png]] 
 * Fill out:
 ** ''Database Server instance'': servername of the machine hosting sde service (must be accessible to the machine upon which ArcGIS Editor for OSM - Server is being installed). 
 ** ''Database'': name of the sde database
@@ -127,17 +127,17 @@ To install the ArcGIS Editor for OSM Server component on ArcGIS 10.1, you will n
 * When the installer is finished, a page will launch with instructions on how to access your new feature service creation interface and what to do next. See [[ArcGIS Editor for OSM Feature Service]] for how to use the newly installed Feature Service interface.
 * '''Important''': After the installation completes, check that the datastore was correctly created.  For steps to check the datastore, see [http://resources.arcgis.com/en/help/main/10.1/index.html#//015400000505000000 "About registering your data with the server"].  If you saw an error that looked like the following during installation, then you'll need to verify the registration. Steps are also provided below.
 
-[[image:register''with''AGS''Error.png]]
+[[images/register_with_AGS_Error.png]]
 
 To remedy this, you'll need to register your datastore with the ArcGIS Server instance after the installer completes. If you proceed with creating feature services with the [[ArcGIS Editor for OSM Feature Service|Create Feature Service interface]], your services will not be created successfully and contain errors. 
 
 First, open ArcCatalog and create an Administration connection to the ArcGIS Server instance where you installed the ArcGIS Editor for OSM Server Component.  After creating the Administrative connection, right click on the connection and select "Server Properties", as shown below:
 
-[[image:register''with''AGS.png]]
+[[images/register_with_AGS.png]]
 
 When the Server Properties dialog opens, select the 'Data Store' tab. On the Data Store tab, if there is an existing connection showing in the 'Registered Databases' window, remove it. Now, assuming there is no connection is showing in the Registered Database window, click the large Plus button to the right. You will have the option to add or import a connection file. Select 'Import', and browse to the connection file at the location where the ArcGIS Editor for OSM Server Component stores its mxd information, e.g., C:\Data\OSM\MXDS by default.  Select the file with the ".sde" suffix, as shown below.
 
-[[image:register''with''AGS2.png]]
+[[images/register_with_AGS2.png]]
 
 After adding this connection, there should be a green checkmark next to the connection in the Registered Databases window. You can close the dialog, and proceed with using the installed ArcGIS Editor for OSM Server Component (no need to reinstall or restart any services).
 
