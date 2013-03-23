@@ -9,13 +9,13 @@ To begin an editing session, enable the “Editor” toolbar in ArcMap and click
 
 Once you accept the licensing terms, you will see a Create Features window to the right of the interface. It  lists all of the available feature templates for editing OSM data. The choice of templates can be filtered down by geometry type, by layer, and by frequency. If you select one of the feature templates and start to edit, features with the default OSM attributes will be created. The [http://help.arcgis.com/en/arcgisdesktop/10.0/help/index.html#/What''is''editing/001t00000001000000 ArcGIS Desktop Editing help topic] describes tools you can use to make edits to downloaded data from OpenStreetMap. In general, any editing tools you can use on data in ArcMap you can use for the downloaded OSM data.
 
-[images/tools20b.png]
+[[images/tools20b.png]]
 
-If you'd like to update the OSM tag attributes for features you're creating, open the attribute window by clicking the [images/tools21.png] button. The attribute window for OpenStreetMap is a little different from the default ArcGIS attribute dialog and it aims to guide you in collecting the appropriate [http://wiki.openstreetmap.org/wiki/Tags tags] for each feature. The attribute window has three columns containing the name of the tag in the left most column, the value of the tag in the middle column and potentially a link to the OSM wiki page for further information about the type and the collection rules for each attribute. If the cell value has a combo box it means that a list of suggested values and tag names does exists. The list of values is merely a list of suggestions and user defined entries can be added at any time. 
+If you'd like to update the OSM tag attributes for features you're creating, open the attribute window by clicking the [[images/tools21.png]] button. The attribute window for OpenStreetMap is a little different from the default ArcGIS attribute dialog and it aims to guide you in collecting the appropriate [http://wiki.openstreetmap.org/wiki/Tags tags] for each feature. The attribute window has three columns containing the name of the tag in the left most column, the value of the tag in the middle column and potentially a link to the OSM wiki page for further information about the type and the collection rules for each attribute. If the cell value has a combo box it means that a list of suggested values and tag names does exists. The list of values is merely a list of suggestions and user defined entries can be added at any time. 
 
 '''Advanced Configuration''': You can modify the list of suggestions that appear in the attributes' dropdown such that a custom data model - fore example, the [[Humanitarian OpenStreetMap Team model]]  - could be used. For more information on how to represent a different data model see [[Change the Data Model]].
 
-[images/tools23.png]
+[[images/tools23.png]]
 
 You can stop editing at any time and then later on resume in another edit session. On each save for an edit session, the ArcGIS Editor for OpenStreetMap components track the edit changes and store the respective OSM action in a standalone table. This table (typically named <nowiki>"<name_of_featuredataset>_osm_revision"</nowiki>) is also used to upload changes back to the OpenStreetMap server.
 
