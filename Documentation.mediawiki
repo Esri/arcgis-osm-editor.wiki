@@ -16,7 +16,7 @@
 * [[Change OSM Editing Options]]
 == How-To for the Feature Service ==
 * [[ArcGIS Editor for OSM Feature Service]]
-* [[Editing Features using the JavaScript Editor|Editing Features]]
+* [[Editing Features using the JavaScript Editor]]
 === Customization for the Feature Service ===
 * [[Create a custom template mxd]]
 * [[Change synchronization intervals in Create Feature Service interface]]
