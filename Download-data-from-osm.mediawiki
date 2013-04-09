@@ -1,6 +1,4 @@
-There are two ways to download data from OSM, and they result in different formats of the OSM data. The [[Download OSM Data (XAPI) tool]] will download data from OSM and convert it into an .osm file (known as a 'planet' file). To use the .osm file in ArcMap, you must then run the ‘Load OSM File’ tool to translate it into a feature dataset. The [[Download and Symbolize OSM Data tool]] downloads the data from OSM into a feature dataset, ready to use in ArcMap.
-* [[Use the Download and Symbolize tool|#Download and Symbolize]]
-* [[Use the Download OSM Data (XAPI) tool|#Download XAPI]]
+There are two ways to download data from OSM, and they result in different formats of the OSM data. The '''Download OSM Data (XAPI) tool''' will download data from OSM and convert it into an .osm file (known as a 'planet' file). To use the .osm file in ArcMap, you must then run the ‘Load OSM File’ tool to translate it into a feature dataset. The '''Download and Symbolize OSM Data tool''' downloads the data from OSM into a feature dataset, ready to use in ArcMap. Both tools are described in this topic.
 
 == Use the Download, Extract and Symbolize tool to download OSM data ==
 # OpenStreetMap has limits on how much data you can download at once.  Also, downloaded data for a large extent can take time. For your first edit, focus on a smaller area such as your neighborhood or hometown.  
