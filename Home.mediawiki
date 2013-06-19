@@ -8,7 +8,7 @@ We are very exccited about this release. This version comes with ArcGIS Desktop 
 
 And we're already thinking about what's next after 2.1 - see [[What's Next]] for what will be coming along in 2013.
 
-Click [http://esriosmeditor.codeplex.com/releases/view/98978 here to download the ArcGIS Editor for OSM version 2.1] now!
+Click [http://www.arcgis.com/home/item.html?id=6a2a3c3cece749558393d4e80241ef51 here to download the ArcGIS Editor for OSM version 2.1] now!
 
 == Project Description ==
 The ArcGIS Editor for OpenStreetMap allows you to use ArcGIS tools for working with OpenStreetMap data. You can install tools for ArcGIS Desktop, or a Feature Service component that leverages ArcGIS Server. The Desktop tools allow you to download data from the [http://www.openstreetmap.org OpenStreetMap] servers and store it locally in a geodatabase. You can then use the familiar editing environment of ArcGIS Desktop to create, modify, do network analysis, or delete data. Once you are done editing, you can post back the edit changes to OSM to make them available to all OSM users.  The Server Component allows you to quickly create ArcGIS Server feature services based on OSM data for consuming and editing in a variety of map viewers. See [[documentation]] to get started.
