@@ -1,4 +1,4 @@
-If you're reading this, you likely have data existing in a feature class that you'd like to contribute to OpenStreetMap. This topic will guide you through steps on how to do so; however, it is [[#very important]] that you first understand some things about contributing to OSM this way.
+If you're reading this, you likely have data existing in a feature class that you'd like to contribute to OpenStreetMap. This topic will guide you through steps on how to do so; however, it is [https://github.com/Esri/arcgis-osm-editor/wiki/Contribute-an-existing-dataset-to-osm#wiki-Very_Important_Note_about_Imports very important] that you first understand some things about contributing to OSM this way.
 
 == Very Important Note about Imports ==
 In the OSM community, contributing an existing dataset to OSM is called ''Importing''.  In general, importing data into to OSM is not encouraged by the OSM community for a variety of reasons (see the [http://wiki.openstreetmap.org/wiki/Import OpenStreetMap article on Importing]).  If you understand the reasons and still believe your dataset will enhance the OSM dataset, then please also do the following before you import:
@@ -6,7 +6,7 @@ In the OSM community, contributing an existing dataset to OSM is called ''Import
 # Get permission from the OSM community first before importing. The [http://wiki.openstreetmap.org/wiki/Import/Guidelines Import Guidelines] require you to do this by posting to the [http://lists.openstreetmap.org/listinfo/imports Imports mailing list], and advising you also to communicate with the local OSM community at the location of the dataset you want contribute. The community will appreciate your openness to feedback, and opening the conversation can head off problems before they occur.
 
 == Steps Using ArcGIS Editor for OSM Desktop ==
-* First, make sure you read the [[Contribute Your Dataset to OSM#very important|Very Important Note about Imports]] above.
+* First, make sure you read the [https://github.com/Esri/arcgis-osm-editor/wiki/Contribute-an-existing-dataset-to-osm#wiki-Very_Important_Note_about_Imports Very Important Note about Imports] above.
 * Next, check that your dataset is free from [http://wiki.openstreetmap.org/wiki/Open_Database_License licensing restrictions] that would prevent you from contributing it to OSM.
 * Now you are ready to proceed. What you will do at a high level is prepare your dataset for uploading to OSM by appending it to a container dataset with an OSM-enabled structure. During the append process, the ArcGIS Editor for OSM tools will track the append into the revision table (auto-created when you download data from OSM using these ArcGIS tools) that will be uploaded to OSM to officially contribute your data.  Follow these steps in detail below.
 
