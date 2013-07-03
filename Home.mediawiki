@@ -1,3 +1,5 @@
+==How to Use the ArcGIS Editor for OSM Toolset==
+See the [[Documentation]] topic for the installation, specific workflows, and customizations available.
 == ''News!'' ==
 === OpenStreetMap Mapping Party at the Esri Summer User Conference ===
 Mapping Party at the Esri UC!  Thursday morning July 11th, join other Esri-OSMers to take on a mapping challenge. We'll be mapping project areas designated by the World Bank in conjunction with their local efforts on the ground. For details, see the [http://www.esri.com/landing-pages/events/uc2013/developers#openstreetmap OpenStreetMap Mapping Party] on the Esri UC site.
