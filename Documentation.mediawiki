@@ -1,7 +1,3 @@
-== Overview ==
-* [[What's New]]
-* [[System Requirements, Installation, & Working with the Code|Installation]]
-* [[What's Next]]
 == How-To for the Desktop Tools==
 * [[Download Data from OSM]]
 * [[Edit OSM Data and Upload to OSM]]
