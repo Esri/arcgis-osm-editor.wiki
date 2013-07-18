@@ -1,0 +1,18 @@
+*IMPORTANT: Page under construction!*
+This page captures ArcGIS Editor for OSM Test Scripts. It also can be used for capturing results.
+
+=Desktop Component 10.1=
+Assumptions: Relevant version of ArcGIS Desktop is installed, and also ArcGIS Editor for OSM is installed.
+==Test for Downloading Data==
+===Download Extract & Symbolize===
+This tests the following:
+* Ability to connect to and request data from OpenStreetMap
+* Ability to locate and load osm_domains.xml file and osm_feature_properties.xml files
+* Symbolization models for points, lines, and polygons
+
+To Test:
+* Lau
+
+=Desktop Component, 64 Bit Geoprocessing, 10.1 SP1=
+
+=Server Component, 10.1=
