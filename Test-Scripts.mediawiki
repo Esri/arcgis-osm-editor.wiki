@@ -13,6 +13,20 @@ This tests the following:
 To Test:
 * Lau
 
+==Test for Node ID Ordering==
+This test the ability to upload a feature class using the Import workflow when the feature class was created using the ArcGIS Editor for OSM tools. Specifically, it tests that node IDs are properly tracked when the dataset is appended in preparation for upload.
+
+To Test:
+* Create a feature dataset using the ArcGIS Editor for OSM. Add features to one of the feature classes - e.g., building footprints. Export the feature class into another geodatabase.
+* Follow the workflow for importing, as described at https://github.com/Esri/arcgis-osm-editor/wiki/Contribute-an-existing-dataset-to-osm
+** Download data from OSM
+** Run OSM Attribute Selector to select custom tags (optional)
+** Append data to downloaded OSM data
+** Run Combine Attributes tool (only if you added tags/columns)
+** Attempt to Upload data
+
+Result: Data should upload to OSM without issue and with a reasonable bounding box.
+Fails if: Data does not upload and user experiences error as described [https://github.com/Esri/arcgis-osm-editor/issues/16 here]. Also, if data uploads but bounding box is incorrect or not present.
 =Desktop Component, 64 Bit Geoprocessing, 10.1 SP1=
 
 =Server Component, 10.1=
