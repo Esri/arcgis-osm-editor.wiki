@@ -1,4 +1,4 @@
-*IMPORTANT: Page under construction!*
+'''IMPORTANT: Page under construction!'''
 This page captures ArcGIS Editor for OSM Test Scripts. It also can be used for capturing results.
 
 =Desktop Component 10.1=
@@ -11,7 +11,15 @@ This tests the following:
 * Symbolization models for points, lines, and polygons
 
 To Test:
-* Lau
+* Zoom into area, and launch the Download, Extract, & Symbolize tool
+* Once data is downloaded, use ArcGIS Editor to add the following:
+** two building=yes polygons (with additional attributes "city" and "country" for properties)
+** parking lot points
+** make an existing road more accurate (edit vertices)
+* Use Upload OSM Data tool to submit to OSM
+
+Pass: All features are uploaded successfully. Edited line shows up correctly in OSM. 'City' and 'Country' properties are submitted as tags.
+Fail: Features are not uploaded and/or tags are not submitted.
 
 ==Test for Node ID Ordering==
 This test the ability to upload a feature class using the Import workflow when the feature class was created using the ArcGIS Editor for OSM tools. Specifically, it tests that node IDs are properly tracked when the dataset is appended in preparation for upload.
@@ -25,8 +33,8 @@ To Test:
 ** Run Combine Attributes tool (only if you added tags/columns)
 ** Attempt to Upload data
 
-Result: Data should upload to OSM without issue and with a reasonable bounding box.
-Fails if: Data does not upload and user experiences error as described [https://github.com/Esri/arcgis-osm-editor/issues/16 here]. Also, if data uploads but bounding box is incorrect or not present.
+Pass: Data should upload to OSM without issue and with a reasonable bounding box.
+Fail: Data does not upload and user experiences error as described [https://github.com/Esri/arcgis-osm-editor/issues/16 here]. Also, if data uploads but bounding box is incorrect or not present.
 =Desktop Component, 64 Bit Geoprocessing, 10.1 SP1=
 
 =Server Component, 10.1=
