@@ -8,7 +8,9 @@ In the OSM community, contributing an existing dataset to OSM is called ''Import
 == Steps Using ArcGIS Editor for OSM Desktop ==
 * First, make sure you read the [https://github.com/Esri/arcgis-osm-editor/wiki/Contribute-an-existing-dataset-to-osm#wiki-Very_Important_Note_about_Imports Very Important Note about Imports] above.
 * Next, check that your dataset is free from [http://wiki.openstreetmap.org/wiki/Open_Database_License licensing restrictions] that would prevent you from contributing it to OSM.
-* Now you are ready to proceed. What you will do at a high level is prepare your dataset for uploading to OSM by appending it to a container dataset with an OSM-enabled structure. During the append process, the ArcGIS Editor for OSM tools will track the append into the revision table (auto-created when you download data from OSM using these ArcGIS tools) that will be uploaded to OSM to officially contribute your data.  Follow these steps in detail below.
+* Now you are ready to proceed. What you will do at a high level is prepare your dataset for uploading to OSM by appending it to a container dataset with an OSM-enabled structure. During the append process, the ArcGIS Editor for OSM tools will track the append into the revision table (auto-created when you download data from OSM using these ArcGIS tools) that will be uploaded to OSM to officially contribute your data. So, here are the steps: Download OSM data for the extent of your dataset, use OSM Attribute Selector to add additional relevant fields to the OSM dataset, use the Append tool to append your data to the OSM dataset, run Combing OSM Attributes tool to map the new fields to the OSM tag schema, and then use the Upload OSM Data tool to upload the revision table. '''Note:''' if the data you are contributing to OSM was created using the ArcGIS Editor for OSM Toolbox (e.g., the desktop or server component) then its recommended that you contact our team first, as the underlying OSM node ids must be removed from your dataset before the appending step. 
+
+Details for these high level steps are below.
 
 === Step 1: Download an area from OSM ===
 OSM data has a specific structure that your existing ArcGIS feature class likely does not have. You will need to get a skeleton OSM-enabled ArcGIS dataset into your ArcMap environment to which you can add your dataset. The ArcGIS Editor for OSM tools translate the OSM data into an OSM-enabled ArcGIS feature class. To get this OSM-enabled ArcGIS feature class, use one of the methods for Downloading data from OSM as described in the [[Download Data from OSM]] documentation.  Note, if you used the .OSM file method, you'll need to run the "Load OSM File" tool afterwards.  Once you have finished downloading data from OSM with the ArcGIS Editor for OSM tools, the result should be that you have a feature dataset that will be the "Target" OSM-enabled ArcGIS feature dataset to which you will append your data.
@@ -20,6 +22,8 @@ It is possible that the target feature classes do not contain features that are 
 
 === Step 3: Investigate field mappings and Add missing fields to the target ===
 Identify what type of feature class is your source data - point, line, or polygon. Open the Attribute table for the target feature class that corresponds to that type - e.g., <nowiki>targetDatasetName_pt, targetDatasetName_ln, or targetDatasetName_ply</nowiki>. Now open the Attribute table for your source dataset.  Compare the attributes for each dataset.  Does the information in your source table map to any of the columns defined by OSM in the target dataset?  Write down these mappings.  Is there data in your source dataset that you know exists as a [http://wiki.openstreetmap.org/wiki/Tag tag] in OSM but is not in the table? If so and you want that information to be added to OSM, use the OSM Attribute Selector tool to browse to the target feature class and select tags from OSM that should be added to the target's table. Add this mapping from your source dataset to this new column in the list of mappings you're writing down.
+
+'''IMPORTANT:''' if your source dataset contains fields that won't be used in the OSM dataset and are not basic fields for features in ArcGIS (e.g., ObjectID, shape length, shape area...), then remove these fields from your source dataset before proceeding to the appending step.
 
 === Step 4: Append the Source to the Target ===
 After adding any missing fields to the target feature class, you are ready to append your source data to the target.  In the ArcToolbox Window, Open the 'Data Management Tools' toolbox, and then the 'General' toolset. Select the 'Append' tool. In the 'Append' dialog, fill in the following:
@@ -39,5 +43,9 @@ If you ran the "OSM Attribute Selector" tool earlier, or if you manually added a
 === Step 7: Upload OSM Data ===
 Now that your dataset is integrated with an OSM-enabled feature class, you can upload it to OpenStreetMap.  Click the Upload OSM Data tool, and follow instructions at the [[Edit OSM Data and Upload to OSM#Upload to OSM|Upload to OSM]] documentation. Note that in this step you are not re-uploading the data that you downloaded from OSM; what really happens is the information in the table that tracked the revisions, including your append and any of the edits afterwards, is uploaded.
 
+=== If this workflow was unsuccessful...===
+If the workflow was unsuccessful, try this workflow again with a brand new map document, and use only one OSM Dataset in this map document, e.g., don't have a couple OSM datasets open or in use, and don't run this workflow after doing an edit session with a different OSM dataset.
+
+If still not successful, contact us and we'll help.
 ----
 Back to [[Documentation]]
