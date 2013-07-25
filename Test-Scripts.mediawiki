@@ -32,6 +32,7 @@ To Test:
 ** Append data to downloaded OSM data
 ** Run Combine Attributes tool (only if you added tags/columns)
 ** Attempt to Upload data
+** Repeat test with different OSM dataset and contributed data, but in same MXD. If process fails, could indicate this issue: https://github.com/Esri/arcgis-osm-editor/issues/18
 
 Pass: Data should upload to OSM without issue and with a reasonable bounding box.
 Fail: Data does not upload and user experiences error as described [https://github.com/Esri/arcgis-osm-editor/issues/16 here]. Also, if data uploads but bounding box is incorrect or not present.
