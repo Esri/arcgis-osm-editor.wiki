@@ -36,6 +36,24 @@ To Test:
 
 Pass: Data should upload to OSM without issue and with a reasonable bounding box.
 Fail: Data does not upload and user experiences error as described [https://github.com/Esri/arcgis-osm-editor/issues/16 here]. Also, if data uploads but bounding box is incorrect or not present.
+==Testing .OSM File Capbilities==
+This tests the following:
+* Connecting to and passing query along to a XAPI endpoint
+* Loading an .osm file to a file GDB
+* Creating a Network Dataset
+
+To Test:
+* Set the map document's data frame coordinate system to WGS 84. Zoom to a relatively large area in a city where you are familiar with the roads. Then launch the "Download OSM Data (XAPI)" tool, and enter information in the tool dialog as follows:
+** Use the default XAPI endpoint, or another XAPI endpoint for testing
+** In the "" parameter, leave the default, an astericks, so all types can be selected
+** In the "" parameter, enter ''highway=*'' to select all road features
+** Choose a location to save the resulting file, and make sure to give it an .osm extension
+* Run the tool. The OSM file will not be added to the interface, but you should see it in the location specified in the tool parameters.
+* Now open the "Load OSM File" tool. Browse to your newly created .osm file. Choose to create the OSM feature dataset in a fresh geodatabase. Run the tool.
+* When the tool completed, open the Geoprocessing menu at the top of ArcMap and make sure that background geoprocessing is disabled (e.g., the "Enable" box is unchecked).  Close the Geoprocessing menu.
+* Select the "Create OSM Network Dataset" tool. Fill out the parameters as specified. Choose the DriveGeneric.xml. Run the tool.
+* Add the resulting network dataset to the map. Use the Network Analyst tools to create a route. Verify that the route respects the directions (one ways, etc.) for which you are familiar.
+
 =Desktop Component, 64 Bit Geoprocessing, 10.1 SP1=
 
 =Server Component, 10.1=
