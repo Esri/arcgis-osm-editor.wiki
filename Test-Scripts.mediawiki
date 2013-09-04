@@ -45,8 +45,8 @@ This tests the following:
 To Test:
 * Set the map document's data frame coordinate system to WGS 84. Zoom to a relatively large area in a city where you are familiar with the roads. Then launch the "Download OSM Data (XAPI)" tool, and enter information in the tool dialog as follows:
 ** Use the default XAPI endpoint, or another XAPI endpoint for testing
-** In the "" parameter, leave the default, an astericks, so all types can be selected
-** In the "" parameter, enter ''highway=*'' to select all road features
+** In the "Download OSM Type" parameter, leave the default, an astericks, so all types can be selected
+** In the "Request Predicate" parameter, enter ''highway=*'' to select all road features
 ** Choose a location to save the resulting file, and make sure to give it an .osm extension
 * Run the tool. The OSM file will not be added to the interface, but you should see it in the location specified in the tool parameters.
 * Now open the "Load OSM File" tool. Browse to your newly created .osm file. Choose to create the OSM feature dataset in a fresh geodatabase. Run the tool.
