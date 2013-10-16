@@ -1,8 +1,9 @@
 ==How to Use the ArcGIS Editor for OSM Toolset==
 See the [[Documentation]] topic for the installation, specific workflows, and customizations available.
 == ''News!'' ==
-=== OpenStreetMap Mapping Party at the Esri Summer User Conference ===
-Mapping Party at the Esri UC!  Thursday morning July 11th, join other Esri-OSMers to take on a mapping challenge. We'll be mapping project areas designated by the World Bank in conjunction with their local efforts on the ground. For details, see the [http://www.esri.com/landing-pages/events/uc2013/developers#openstreetmap OpenStreetMap Mapping Party] on the Esri UC site.
+=== Attend an OpenStreetMap Mapping Party, October 19th & 20th ===
+OpenStreetMap hosts quarterly 'Editathons', which are mapping parties that meet all over the United States to improve the OSM map through specific challenges. Read more [http://wiki.openstreetmap.org/wiki/US_Fall_Editathon_2013 here] - and join an Editathon near you!
+
 === ArcGIS Editor for OSM version 2.1 is Final ===
 We are very exccited about this release. This version comes with ArcGIS Desktop and ArcGIS Server components, and also a setup for ArcGIS Desktop with the 64 bit Background Geoprocessing if that's what you've got. Check out the [[What's New]] topic for details - but some things you can look forward to are compatibility with the 10.1 environment, the new [[Create a Network Dataset from OSM Data]] functionality, and some performance improvements.  See [[Documentation]] to get started with the ArcGIS Editor for OSM.  
 
