@@ -1,7 +1,8 @@
-'''IMPORTANT: Page under construction!'''
 This page captures ArcGIS Editor for OSM Test Scripts. It also can be used for capturing results.
 
-=Desktop Component 10.1=
+'''Important:''' During initial testing, publish OSM data to OSM Dev endpoint at http://api06.dev.openstreetmap.org instead of production: 
+
+=Desktop Component=
 Assumptions: Relevant version of ArcGIS Desktop is installed, and also ArcGIS Editor for OSM is installed.
 ==Test for Downloading Data==
 ===Download Extract & Symbolize===
@@ -17,11 +18,12 @@ To Test:
 ** parking lot points
 ** make an existing road more accurate (edit vertices)
 * Use Upload OSM Data tool to submit to OSM
+* Look at Changeset on OSM and verify that points, ways, and relations came through correctly and that geometries and tags are also correct
 
 Pass: All features are uploaded successfully. Edited line shows up correctly in OSM. 'City' and 'Country' properties are submitted as tags.
 Fail: Features are not uploaded and/or tags are not submitted.
 
-==Test for Node ID Ordering==
+==Test for Node ID Ordering 1==
 This test the ability to upload a feature class using the Import workflow when the feature class was created using the ArcGIS Editor for OSM tools. Specifically, it tests that node IDs are properly tracked when the dataset is appended in preparation for upload.
 
 To Test:
@@ -36,6 +38,16 @@ To Test:
 
 Pass: Data should upload to OSM without issue and with a reasonable bounding box.
 Fail: Data does not upload and user experiences error as described [https://github.com/Esri/arcgis-osm-editor/issues/16 here]. Also, if data uploads but bounding box is incorrect or not present.
+==Test for Node ID Ordering 2==
+* Open ArcMap
+* Run Download OSM Data tool for two different geographies, resulting in two unique datasets
+* Symbolize each
+* Edit the first dataset and save edits
+** Open revision table and verify that all nodes and ways are captured in the table
+* Edit the second dataset and save edits
+** Open revision table and verify that all nodes and ways are captured in the table
+* Upload first set, and the second set edits
+* Verify that all edits appear in OSM changeset, and that geographies and tags appear as well
 ==Testing .OSM File Capbilities==
 This tests the following:
 * Connecting to and passing query along to a XAPI endpoint
