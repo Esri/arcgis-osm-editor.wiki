@@ -5,7 +5,7 @@ The ArcGIS Editor for OpenStreetMap team provides prototype development of a Ser
 == System Requirements ==
 '''Operating Systems'''
 
-The following operating systems have been tested with the Server Component. If you find other OS that work well, please let us know. '''Note''', 32 bit systems are not supported for the Server Component with the version 2.1.
+The following operating systems have been tested with the Server Component. If you find other OS that work well, please let us know. '''Note''', 32 bit systems are not supported for the Server Component.
 * Windows 2003 Server SP2 64 bit (note - will not work with MS SQL Server - see known issue [http://esriosmeditor.codeplex.com/workitem/11233 11233].
 * Windows 2008 Server 64-bit
 * Windows 2008 R2 Server 64-bit
