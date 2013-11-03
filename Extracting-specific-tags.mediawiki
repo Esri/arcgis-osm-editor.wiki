@@ -1,6 +1,6 @@
 When you download data from OSM using the ArcGIS Editor for OSM tools, you may find that certain information captured in the OSM tags is not downloaded with the features. This is because only information that is used for categorizing and symbolizing the data is downloaded automatically; if all the tag information was downloaded, the result would be an unwieldy attribute table with hundreds of columns, with most of the values being 'Null'.
 
-If in your workflows you are always interested in a specific tag value, you should update the 'Download, Extract, and Symbolize OSM Data' model to include that tag.  Instructions for doing this are below - note, this customization applies to ArcGIS Editor for OSM version 2.0 and higher.
+If in your workflows you are always interested in a specific tag value, you should update the 'Download, Extract, and Symbolize OSM Data' model to include that tag. 
 
 == How to Update the Model to Extract Specific Tags ==
 Follow the steps here to see how to update the 'Download, Extract, and Symbolize OSM Data' model. In our example, we will update the model to extract the [http://wiki.openstreetmap.org/wiki/Name 'name' field] field.  
