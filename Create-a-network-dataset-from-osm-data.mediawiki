@@ -1,11 +1,9 @@
 == Create a Network Dataset from OSM Data ==
-'''Important''': this functionality is only available in the ArcGIS Editor for OSM version 2.1.
-
 A Network Dataset is a dataset that describes the travelling of an agent - e.g., pedestrian, truck driver, cyclist, etc. - along a route.  See [http://resources.arcgis.com/en/help/main/10.1/index.html#/What_is_a_network_dataset/004700000007000000 What is a Network Dataset?] for more. Analyses such as the quickest route between two points, the area of service for a business, what barriers are in the path of a specific route, and more are possible when working with a network dataset. ArcGIS provides tools for such analysis through the [http://resources.arcgis.com/en/help/main/10.1/index.html#/A_quick_tour_of_the_ArcGIS_Network_Analyst_extension/004700000002000000 Network Analyst extension].
 
 This workflow describes how to use the ArcGIS Editor for OSM’s '''Create OSM Network Dataset''' tool to create a network dataset from OpenStreetMap data.
 
-*Important*:  Your network will only be as good as the underlying data.  Some areas of the world simply do not have adequate information to facilitate creating a useful network dataset. While you are working with the network dataset tools for the first time, choose an area that is likely to have good routing information – a good place to start are some of the larger European cities. Once you are comfortable with working with the tool, then try other locations – you may discover there is a lot of important routing information you can contribute to OpenStreetMap for these areas!
+*Important*:  Your network will only be as good as the underlying data.  Some areas do not have adequate information to facilitate creating a useful network dataset. While you are working with the network dataset tools for the first time, choose an area that is likely to have good routing information – a good place to start are some of the larger European cities. Once you are comfortable with working with the tool, then try other locations – you may discover there is a lot of important routing information you can contribute to OpenStreetMap for these areas!
 
 Follow the steps below to Create a Network Dataset from OSM Data.
 === Verify that the Network Analyst extension is checked ===
