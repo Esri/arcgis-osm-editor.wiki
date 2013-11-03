@@ -10,7 +10,7 @@
 * [[Create Custom Models]]
 * [[Change the Data Model]]
 * [[Change OSM Editing Options]]
-== How-To for the Feature Service ==
+== How-To for the Prototype Feature Service Component ==
 * [[ArcGIS Editor for OSM Feature Service]]
 * [[Editing Features using the JavaScript Editor]]
 === Customization for the Feature Service ===
