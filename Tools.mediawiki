@@ -4,10 +4,10 @@ This section is divided into three parts: '''Description of the Geoprocessing To
 The interaction with the OSM server is accomplished using geoprocessing tools to download, manage, and upload data. To learn more about the role of geoprocessing within the ArcGIS framework please refer to [http://resources.arcgis.com/content/geoprocessing].  
 
 == <nowiki>OSM_on_AGS</nowiki> Toolbox ==
-If you have installed the [[ArcGIS Editor for OpenStreetMap Feature Service]] component available with version 2.0 or above, you will see an additional toolbox installed in your ArcMap environment, called ''OSM_on_AGS''. The scripts in this toolbox are for running the Feature Service components, and are not for use in ArcMap. This toolbox will not appear if you have not installed the Feature Service component.
+If you have installed the prototype [[ArcGIS Editor for OpenStreetMap Feature Service]] component, you will see an additional toolbox installed in your ArcMap environment, called ''OSM_on_AGS''. The scripts in this toolbox are for running the Feature Service components, and are not for use in ArcMap. This toolbox will not appear if you have not installed the Feature Service component.
 
 == OpenStreetMap Toolbox ==
-Geoprocessing tools are provided for the interaction with the OpenStreetMap data, and referenced in models also provided with the OpenStreetMap Toolbox. An additional tool – Create OSM Network Dataset – will appear if you’ve installed ArcGIS Editor for OSM version 2.1.
+Geoprocessing tools are provided for the interaction with the OpenStreetMap data, and referenced in models also provided with the OpenStreetMap Toolbox.
 
 [[images/tools10.png]]
 
@@ -28,8 +28,8 @@ This tool allows you to combine user-defined attribute fields into a field conta
 
 The converse of this tool is the ''OSM Attribute Selector''.
 
-=== Create OSM Network Dataset - version 2.1 only ===
-This tool provides the ability to create a network dataset from a given OSM dataset. This capability requires a configuration file to define the barriers, junctions, turns, and roads. This configuration file can be generated from a script also provided upon installation. For detailed instructions for using this tool in a workflow, see [[Create a Network Dataset from OSM Data]].  The first parameter, ‘Input OSM Feature Dataset’, is the path to an OSM-enabled feature dataset. You can obtain an OSM-enabled feature dataset by running the [[Tools#Download and Symbolize OSM Data|Download, Extract, and Symbolize OSM Data]] or the [[Tools#Load OSM File|Load OSM File]] tools.  The second parameter, ‘Network Configuration File’ is the path to a configuration file that defines the barriers, junctions, turns, roads, and other information for generating the network dataset. Sample files you can use come with the version 2.1 installation.  The final parameter, ‘Output Network Dataset’, is the name of the network dataset that will be created. This field is auto-populated after filling out the first parameter, but is editable if desired. 
+=== Create OSM Network Dataset ===
+This tool provides the ability to create a network dataset from a given OSM dataset. This capability requires a configuration file to define the barriers, junctions, turns, and roads. This configuration file can be generated from a script also provided upon installation. For detailed instructions for using this tool in a workflow, see [[Create a Network Dataset from OSM Data]].  The first parameter, ‘Input OSM Feature Dataset’, is the path to an OSM-enabled feature dataset. You can obtain an OSM-enabled feature dataset by running the [[Tools#Download and Symbolize OSM Data|Download, Extract, and Symbolize OSM Data]] or the [[Tools#Load OSM File|Load OSM File]] tools.  The second parameter, ‘Network Configuration File’ is the path to a configuration file that defines the barriers, junctions, turns, roads, and other information for generating the network dataset. Sample files you can use come with the ArcGIS Editor for OpenStreetMap installation.  The final parameter, ‘Output Network Dataset’, is the name of the network dataset that will be created. This field is auto-populated after filling out the first parameter, but is editable if desired. 
 The result of running this tool will be that your OSM feature dataset is transformed into a Network dataset. In addition to the new network feature class that is createed, it will also include a feature class for barriers, turns, junctions, and roads. After generating the network dataset, you can use the [http://resources.arcgis.com/en/help/main/10.1/index.html#//004700000002000000 ArcGIS Network Analyst extension tools] to work with the dataset.
 
 === Download OSM Data ===
@@ -53,7 +53,7 @@ The Download OSM Data (XAPI) tool will download data from an OSM xapi endpoint a
 === Load OSM Diff Files ===
 This tool is used to synchronize your downloaded OSM data with the planet diff files available from the OSM server. Two possible use cases are:
 * You've loaded and symbolized an OSM file into your ArcMap interface, and want to get the latest updates from the OSM server without downloading all of the features again.
-* You want to synchronize your data with the latest updates programatically. The [[ArcGIS Editor for OpenStreetMap Feature Service]] uses this capability for this purpose. 
+* You want to synchronize your data with the latest updates programatically. The prototype [[ArcGIS Editor for OpenStreetMap Feature Service]] uses this capability for this purpose. 
 When you use this tool, you will be prompted to enter the following parameters:
 * OpenStreetMap planet diff files base download URL: the URL to the planet diff file location.  The parameter specifies the base URL for the hour-replicate and minute-replicate directories, but this tool uses both to determine what changes need to be retrieved.
 * Input OSM Feature Dataset: the target feature dataset you've been working with that you want to be synchronized with the OpenStreetMap server data.
