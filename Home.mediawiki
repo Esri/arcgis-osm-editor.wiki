@@ -9,7 +9,7 @@ To get the latest for your version, download the .zip file from the correspondin
 *[http://www.arcgis.com/home/item.html?id=6a2a3c3cece749558393d4e80241ef51 10.1 - ArcGIS Editor for OpenStreetMap, 10.1]
 *[http://www.arcgis.com/home/item.html?id=620e5a4c4e3d4125aed3f66110870257 10.0 - ArcGIS Editor for OpenStreetMap, 10.0]
 
-It is highly recommended that if you were using a previous release of the ArcGIS Editor for OSM for contributing data to OpenStreetMap, you update your installation to this new release. The update includes performance improvements, accounts for OSM node IDs being 64 bit integers, addresses issues with how the geometry of contributed edits are uploaded to OSM, and includes updates to the Create OSM Network Dataset capabilities.
+'''It is highly recommended that if you were using a previous release of the ArcGIS Editor for OSM for contributing data to OpenStreetMap, you update your installation to this new release.''' The update includes performance improvements, accounts for OSM node IDs being 64 bit integers, addresses issues with how the geometry of contributed edits are uploaded to OSM, and includes updates to the Create OSM Network Dataset capabilities.
 
 To apply the update, do the following:
 #Download the updated installer from the provided ArcGIS Online page.
