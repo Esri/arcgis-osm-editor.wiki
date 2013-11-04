@@ -1,21 +1,27 @@
 ==How to Use the ArcGIS Editor for OSM Toolset==
 See the [[Documentation]] topic for the installation, specific workflows, and customizations available.
 == ''News!'' ==
-=== Attend an OpenStreetMap Mapping Party, October 19th & 20th ===
-OpenStreetMap hosts quarterly 'Editathons', which are mapping parties that meet all over the United States to improve the OSM map through specific challenges. Read more [http://wiki.openstreetmap.org/wiki/US_Fall_Editathon_2013 here] - and join an Editathon near you!
+=== Updates for ArcGIS Editor for OSM, 10.0, 10.1 and 10.2 release! ===
+Updated version of the ArcGIS Editor for OSM Desktop 10.0 and 10.1 are now available, and we are excited to announce the release of ArcGIS Editor for OSM 10.2.
 
-=== ArcGIS Editor for OSM version 2.1 is Final ===
-We are very exccited about this release. This version comes with ArcGIS Desktop and ArcGIS Server components, and also a setup for ArcGIS Desktop with the 64 bit Background Geoprocessing if that's what you've got. Check out the [[What's New]] topic for details - but some things you can look forward to are compatibility with the 10.1 environment, the new [[Create a Network Dataset from OSM Data]] functionality, and some performance improvements.  See [[Documentation]] to get started with the ArcGIS Editor for OSM.  
+To get the latest for your version, download the .zip file from the corresponding ArcGIS Online page:
+*[http://www.arcgis.com/home/item.html?id=16970017f81349548d0a9eead0ebba39 10.2 - ArcGIS Editor for OpenStreetMap, 10.2]
+*[http://www.arcgis.com/home/item.html?id=6a2a3c3cece749558393d4e80241ef51 10.1 - ArcGIS Editor for OpenStreetMap, 10.1]
+*[http://www.arcgis.com/home/item.html?id=620e5a4c4e3d4125aed3f66110870257 10.0 - ArcGIS Editor for OpenStreetMap, 10.0]
 
-And we're already thinking about what's next after 2.1 - see [[What's Next]] for what will be coming along in 2013.
+It is highly recommended that if you were using a previous release of the ArcGIS Editor for OSM for contributing data to OpenStreetMap, you update your installation to this new release. The update includes performance improvements, accounts for OSM node IDs being 64 bit integers, addresses issues with how the geometry of contributed edits are uploaded to OSM, and includes updates to the Create OSM Network Dataset capabilities.
 
-Click [http://www.arcgis.com/home/item.html?id=6a2a3c3cece749558393d4e80241ef51 here to download the ArcGIS Editor for OSM version 2.1] now!
+To apply the update, do the following:
+#Download the updated installer from the provided ArcGIS Online page.
+#Uninstall your previous version of ArcGIS Editor for OpenStreetMap.
+#Run the setup.exe in the .zip file you downloaded in Step 1.
+#When the setup is complete, the OpenStreetMap Toolbox will be available in your System Toolboxes when you launch ArcMap and browse in the catalog window (this is no change from the previous 10.1 release, but will be a new location for users of 10.0).
 
-===OSM Node IDs exceed 32 bit limit - You may need to install an update===
-'''If you are using ArcGIS Editor for OSM version 2.0''' - compatible with '''ArcGIS 10.0''' - then you may notice errors when working with any changesets posted to OSM after February 9. On February 9, the count for OSM node IDs exceeded the 32 bit character limit.  The ArcGIS Editor for OSM tools released with version 2.1 included adjustments to support 64 bit node IDs, but the release was compatible with only ArcGIS 10.1.  We've recently posted a release candidate for ArcGIS 10.0 users that includes 64 bit node ID support for the ArcGIS 10.0 OSM tools - see the '''ArcGIS_Editor_for_OSM_2_1_for_10_0_RC.zip''' file at [[http://github.com/Esri/arcgis-osm-editor/tree/master/setups]].
+===OSM Node IDs exceed 32 bit limit - another good reason to upgrade ===
+'''If you are using ArcGIS Editor for OSM version 2.0''' - compatible with '''ArcGIS 10.0''' - then you may notice errors when working with any changesets posted to OSM after February 9, 2013. On that day, the count for OSM node IDs exceeded the 32 bit character limit.  The new release for ArcGIS 10.0 includes 64 bit node ID support for the ArcGIS 10.0 OSM tools - download it [http://www.arcgis.com/home/item.html?id=620e5a4c4e3d4125aed3f66110870257 here].
 
 == Project Description ==
-The ArcGIS Editor for OpenStreetMap allows you to use ArcGIS tools for working with OpenStreetMap data. You can install tools for ArcGIS Desktop, or a Feature Service component that leverages ArcGIS Server. The Desktop tools allow you to download data from the [http://www.openstreetmap.org OpenStreetMap] servers and store it locally in a geodatabase. You can then use the familiar editing environment of ArcGIS Desktop to create, modify, do network analysis, or delete data. Once you are done editing, you can post back the edit changes to OSM to make them available to all OSM users.  The Server Component allows you to quickly create ArcGIS Server feature services based on OSM data for consuming and editing in a variety of map viewers. See [[documentation]] to get started.
+The ArcGIS Editor for OpenStreetMap supports working with OpenStreetMap data in ArcGIS. You can load data from OpenStreetMap and store it in a geodatabase, and then use the familiar editing environment of ArcGIS Desktop to create, modify, do network analysis, or update data. Once you are done editing, you can post back the edit changes to OSM to make them available to all OSM users.  See [[documentation]] to get started.
 
 == ArcGIS Desktop for Home Use Program ==
 Through the [http://www.esri.com/arcgis-for-home/index.html ArcGIS for Home Use Program] you can get ArcGIS Desktop, install the ArcGIS Editor for OpenStreetMap extension (free), and then use the powerful ArcGIS editing environment to download and use OSM data, and contribute data back to OSM. 
