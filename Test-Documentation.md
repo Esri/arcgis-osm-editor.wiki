@@ -8,5 +8,6 @@ WHO Ebola Response Project goals are to deliver operational maps to the WHO and 
 
 ***
 />  `To be tested`
-http://www.kth.se/polopoly_fs/1.496662!/image/1-West%20Africa%20Ebola%20Outbreak-kopia%20(1).jpg
+
+# Ebola Map
 ![](http://www.kth.se/polopoly_fs/1.496662!/image/1-West%20Africa%20Ebola%20Outbreak-kopia%20(1).jpg)
