@@ -3,7 +3,7 @@ See the [[Documentation]] topic for the installation, specific workflows, and cu
 
 == ''News!'' ==
 === Updates for ArcGIS Editor for OSM, 10.3 release! ===
-Updated version of the ArcGIS Editor for OSM Desktop 10.3 are now available.
+Updated version of the ArcGIS Editor for OSM Desktop 10.3 is now available.
 
 To get the latest for your version, download the .zip file from the corresponding ArcGIS Online page:
 *[http://www.arcgis.com/home/item.html?id=75716d933f1c40a784243198e0dc11a1 10.3.x - ArcGIS Editor for OpenStreetMap, 10.3.x]
