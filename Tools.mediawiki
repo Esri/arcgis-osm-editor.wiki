@@ -1,10 +1,7 @@
 This section is divided into three parts: '''Description of the Geoprocessing Tools''', '''Advanced Tools''' (for the brave and super geeky) and '''Description of Editing Tools'''.
 
 == Description of the Geoprocessing Tools & Models ==
-The interaction with the OSM server is accomplished using geoprocessing tools to download, manage, and upload data. To learn more about the role of geoprocessing within the ArcGIS framework please refer to [http://resources.arcgis.com/content/geoprocessing].  
-
-== <nowiki>OSM_on_AGS</nowiki> Toolbox ==
-If you have installed the prototype [[ArcGIS Editor for OpenStreetMap Feature Service]] component, you will see an additional toolbox installed in your ArcMap environment, called ''OSM_on_AGS''. The scripts in this toolbox are for running the Feature Service components, and are not for use in ArcMap. This toolbox will not appear if you have not installed the Feature Service component.
+The interaction with the OSM server is accomplished using geoprocessing tools to download, manage, and upload data. To learn more about the role of geoprocessing within the ArcGIS framework please refer to [http://desktop.arcgis.com/en/desktop/latest/main/tools/a-quick-tour-of-geoprocessing-tool-references.htm].  
 
 == OpenStreetMap Toolbox ==
 Geoprocessing tools are provided for the interaction with the OpenStreetMap data, and referenced in models also provided with the OpenStreetMap Toolbox.
@@ -219,6 +216,9 @@ This tool allows the user to compare two feature classes to determine the simila
 
 === Export to OSM File ===
 Export OpenStreetMap feature classes into the OSM XML format.
+
+= <nowiki>OSM_on_AGS</nowiki> Toolbox =
+If you have installed the prototype ArcGIS Editor for OpenStreetMap Feature Service component, you will see an additional toolbox installed in your ArcMap environment, called ''OSM_on_AGS''. The scripts in this toolbox are for running the Feature Service components, and are not for use in ArcMap. This toolbox will not appear if you have not installed the Feature Service component.
 
 = Description of Editing Tools =
 The ArcGIS Editor for OpenStreetMap is an extension to the existing editor environment for the desktop. Please be sure to read the introduction to editing data at ArcGIS 10 in the Web help - [http://help.arcgis.com/en/arcgisdesktop/10.0/help/index.html#/What_is_editing/001t00000001000000].
