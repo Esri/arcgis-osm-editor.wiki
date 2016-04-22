@@ -6,7 +6,7 @@
 * The default XAPI endpoint in the "Download OSM Data (XAPI)" tool has been updated to the overpass API
 * A number of changes and fixes were carried out to improve the rendering of features in the geodatabase, including the tagging and ordering of nodes and the geometry of features
 
-# 10.3 and 10.2.2 Update
+# 10.3 and 10.2.2 Release Notes
 ## Tool Use Change
 * **For Workflows where you plan to upload data back to OSM**, you must first run the "Add OSM Editor Extension" tool on your three OSM feature classes in your feature dataset before editing, and then using the "Upload to OSM" tool. If you do not Add the OSM Editor Extension first, the editing workflow will not track the geometry of your edits.
 * **Known limit on the "Load OSM File":** the OSM world dataset is so large now that the file geodatabase model is insufficient to store the planet dataset. Smaller geographies - continents, countries - are OK.
