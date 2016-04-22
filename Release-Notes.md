@@ -1,3 +1,11 @@
+#10.4.x Release Notes
+## New Tools
+* **OSM File Loader (Load Only):** This tool loads data from a .OSM file into a geodatabase and creates points, line, and polygon features from the content, much like the "Load OSM File" tool. However, the new tool loads the data in a slightly different (more simple) schema for analysis and display purposes. The resulting dataset is not intended to be resubmitted to the OSM server, as the simplified schema doesn't maintain all of the information necessary for facilitating uploads to OSM. In limited testing the loader is between 2-3 times faster than the original tool. **Note**: You need to ensure that the path to your current python location is added to the PATH environment variable before launching ArcMap and running the tool.  Also, the tool honors the Scratch Workspace and Parallel Processing environment parameters for distributing the python processing. 
+
+## Other Changes
+* The default XAPI endpoint in the "Download OSM Data (XAPI)" tool has been updated to the overpass API
+* A number of changes and fixes were carried out to improve the rendering of features in the geodatabase, including the tagging and ordering of nodes and the geometry of features
+
 # 10.3 and 10.2.2 Update
 ## Tool Use Change
 * **For Workflows where you plan to upload data back to OSM**, you must first run the "Add OSM Editor Extension" tool on your three OSM feature classes in your feature dataset before editing, and then using the "Upload to OSM" tool. If you do not Add the OSM Editor Extension first, the editing workflow will not track the geometry of your edits.
