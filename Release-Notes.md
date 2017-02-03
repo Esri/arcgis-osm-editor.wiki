@@ -1,3 +1,6 @@
+#10.5.x Release Notes
+Updates to install to support ArcGIS 10.5 and general bug fixes.
+
 #10.4.x Release Notes
 ## New Tools
 * **OSM File Loader (Load Only):** This tool loads data from a .OSM file into a geodatabase and creates points, line, and polygon features from the content, much like the "Load OSM File" tool. However, the new tool loads the data in a slightly different (more simple) schema for analysis and display purposes. The resulting dataset is not intended to be resubmitted to the OSM server, as the simplified schema doesn't maintain all of the information necessary for facilitating uploads to OSM. In limited testing the loader is between 2-3 times faster than the original tool. **Note**: The tool honors the [Scratch Workspace](http://desktop.arcgis.com/en/arcmap/latest/analyze/executing-tools/using-the-current-and-scratch-workspace-environments.htm) and [Parallel Processing](http://desktop.arcgis.com/en/arcmap/latest/tools/environments/parallel-processing-factor.htm) environment parameters for distributing the python processing. 
