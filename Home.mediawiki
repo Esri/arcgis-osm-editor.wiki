@@ -1,13 +1,11 @@
 ==How to Use the ArcGIS Editor for OSM Toolset==
 See the [[Documentation]] topic for the installation, specific workflows, and customizations available.
 
-== ''News'' ==
-Download/installer for 10.5 is available from:
-
-http://www.arcgis.com/home/item.html?id=4533407decd94428817a228cb36964cf
-
-=== ArcGIS Editor for OSM, 10.3 release ===
+=== ArcGIS Editor for OSM ===
 Updated version of the ArcGIS Editor for OSM Desktop 10.5 is now available. Important - please see [[Release Notes]] for key updates included, especially if you've used this tool in the past as there changes to how it works.
+
+Download/installer for 10.5 is available from:
+http://www.arcgis.com/home/item.html?id=4533407decd94428817a228cb36964cf
 
 To get the latest for your version, download the .zip file from the corresponding ArcGIS Online page:
 *[http://www.arcgis.com/home/item.html?id=75716d933f1c40a784243198e0dc11a1 10.3.x - ArcGIS Editor for OpenStreetMap, 10.3.x]
