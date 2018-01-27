@@ -1,5 +1,7 @@
-= What’s New in ArcGIS Editor for OpenStreetMap 2.1 =
-== What's New in both Desktop and Server Components ==
+= What’s New in ArcGIS Editor for OpenStreetMap =
+Release of 10.6 download here : https://www.arcgis.com/home/item.html?id=0c4b24608fc94542ba5d1130c0606802
+
+
 === Compatibility with ArcGIS 10.1 ===
 The Desktop and Server components have been rewritten to leverage the native 64 bit environment updates available in ArcGIS 10.1.
 === Installation ===
