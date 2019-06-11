@@ -1,3 +1,6 @@
+#10.7.x Release Notes
+Updates to install to support ArcGIS 10.7 and general bug fixes.
+
 #10.6.x Release Notes
 Updates to install to support ArcGIS 10.6 and general bug fixes.
 
