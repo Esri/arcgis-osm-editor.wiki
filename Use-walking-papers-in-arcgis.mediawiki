@@ -1,3 +1,5 @@
+''Update June 2019: [http://fieldpapers.org Field Papers] is a continuation of Walking Papers.''
+
 [http://walking-papers.org Walking Papers©] allow you to print maps, draw on them, and then scan them for editing to help OpenStreetMap improve its coverage. Walking Papers© is a product of Stamen Design's [http://mike.teczno.com Michal Migurski].
 
 This workflow will tell you how to acquire, install, and use a script that allows you to use a Walking Papers scan in ArcMap.  The script is called ArcGIS Walking Papers Requester.
